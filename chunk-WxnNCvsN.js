@@ -1,0 +1,1 @@
+import{Fn as kE,Tt as Uh,ct as P,yn as g}from"./chunk-DAV6dyTE.js";var o=class e{http=g(kE);cache$=null;listar(){return this.cache$??=this.http.get(`/api/v1/equipo`).pipe(Uh({bufferSize:1,refCount:!1})),this.cache$}olvidar(){this.cache$=null}static ɵfac=function(c){return new(c||e)};static ɵprov=P({token:e,factory:e.ɵfac,providedIn:`root`})};export{o as t};

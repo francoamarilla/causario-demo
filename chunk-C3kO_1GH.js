@@ -1,0 +1,1 @@
+function e(t){try{return localStorage.getItem(t)}catch{return null}}function n(t,r){try{localStorage.setItem(t,r)}catch{}}var i=`inicio.aviso-visto`;export{i as n,n as r,e as t};
